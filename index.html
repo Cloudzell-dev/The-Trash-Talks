@@ -1,0 +1,483 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Greenleaf Blog</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+      body {
+        background: #f4f7f4;
+        color: #333;
+      }
+      .hero {
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+          url(https://images.unsplash.com/photo-1492496913980-501348b61469?auto=format&fit=crop&w=1600&q=80)
+            center/cover;
+        height: 85vh;
+        color: #fff;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px 8%;
+        background: rgba(0, 0, 0, 0.3);
+        position: sticky;
+        top: 0;
+      }
+      nav ul {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+      }
+      nav a {
+        color: #fff;
+        text-decoration: none;
+      }
+      .hero-content {
+        height: 75vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+      .hero h1 {
+        font-size: 56px;
+        margin-bottom: 12px;
+      }
+      .hero p {
+        font-size: 18px;
+        opacity: 0.9;
+        margin-bottom: 18px;
+        max-width: 800px;
+      }
+      .btn,
+      button {
+        background: #2e7d32;
+        color: #fff;
+        padding: 12px 24px;
+        border: none;
+        border-radius: 30px;
+        text-decoration: none;
+        cursor: pointer;
+      }
+      .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: auto;
+      }
+      .featured {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 30px;
+        margin: 40px 0;
+      }
+      .big-card,
+      .card,
+      .sidebar,
+      .newsletter {
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        overflow: hidden;
+      }
+      .big-card img,
+      .card img {
+        width: 100%;
+        display: block;
+      }
+      .big-card div,
+      .pad,
+      .sidebar,
+      .newsletter {
+        padding: 20px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+      }
+      .card {
+        transition: 0.3s;
+      }
+      .card:hover {
+        transform: translateY(-8px);
+      }
+      footer {
+        text-align: center;
+        background: #1b5e20;
+        color: #fff;
+        padding: 25px;
+        margin-top: 40px;
+      }
+      .newsletter {
+        text-align: center;
+        margin: 40px 0;
+      }
+      .newsletter input {
+        padding: 12px;
+        width: 260px;
+        margin-right: 10px;
+      }
+      .meta {
+        font-size: 13px;
+        color: #777;
+        margin-top: 8px;
+      }
+      .excerpt {
+        margin-top: 12px;
+        line-height: 1.6;
+        color: #555;
+      }
+      .pad h3 {
+        margin-bottom: 8px;
+      }
+      .author {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-top: 12px;
+      }
+      .author img {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+      }
+      .sidebar .widget {
+        padding: 16px;
+        border-bottom: 1px solid #f0f0f0;
+      }
+      .subscribe-btn {
+        margin-top: 12px;
+      }
+      @media (max-width: 900px) {
+        .featured {
+          grid-template-columns: 1fr;
+        }
+        .hero h1 {
+          font-size: 40px;
+        }
+        nav {
+          flex-direction: column;
+          gap: 10px;
+        }
+      }
+    </style>
+  </head>
+ <body>
+  <header class="hero">
+    <nav>
+      <div class="logo" style="font-weight:700; letter-spacing:1px;">
+        EcoWaste
+      </div>
+
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#posts">Articles</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <div class="container">
+        <h1>Building a Cleaner Future Through Proper Waste Management</h1>
+
+        <p>
+          Learn how proper waste segregation, recycling, and sustainable
+          practices can protect our environment and create healthier
+          communities.
+        </p>
+
+        <a class="btn" href="#posts">Explore Articles</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:30px;">
+
+    <section class="featured">
+
+      <article class="big-card">
+
+        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1600&q=80"
+        alt="Recycling"/>
+
+        <div>
+
+          <h2 style="margin-bottom:6px;">
+            Why Solid Waste Management Matters
+          </h2>
+
+          <div class="meta">
+            July 2026 • Environmental Awareness
+          </div>
+
+          <p class="excerpt">
+            Proper solid waste management helps reduce pollution,
+            conserve natural resources, and create cleaner communities.
+            Every individual can make a difference through responsible
+            waste disposal.
+          </p>
+
+          <div class="author">
+
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80"
+            alt="Author">
+
+            <div>
+              <div style="font-weight:700;">
+                EcoBlog Team
+              </div>
+
+              <div class="meta">
+                Environmental Writers
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </article>
+
+      <aside class="sidebar">
+
+        <div class="widget">
+
+          <h3 style="margin-bottom:8px;">
+            About EcoWaste
+          </h3>
+
+          <p class="meta">
+            EcoWaste is dedicated to spreading awareness about
+            solid waste management, recycling, environmental
+            conservation, and sustainable living.
+          </p>
+
+        </div>
+
+        <div class="widget">
+
+          <h4 style="margin-bottom:8px;">
+            Latest Articles
+          </h4>
+
+          <ul style="list-style:none;padding-left:0;">
+
+            <li style="padding:6px 0;border-bottom:1px solid #f0f0f0;">
+              <a href="#" style="color:#2e7d32;text-decoration:none;">
+                Benefits of Recycling
+              </a>
+            </li>
+
+            <li style="padding:6px 0;border-bottom:1px solid #f0f0f0;">
+              <a href="#" style="color:#2e7d32;text-decoration:none;">
+                Waste Segregation at Home
+              </a>
+            </li>
+
+            <li style="padding:6px 0;">
+              <a href="#" style="color:#2e7d32;text-decoration:none;">
+                Reducing Plastic Pollution
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+        <div class="widget" style="padding-bottom:20px;">
+
+          <h4 style="margin-bottom:8px;">
+            Categories
+          </h4>
+
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+
+            <span style="background:#eef7ee;color:#2e7d32;padding:6px 10px;border-radius:20px;font-size:13px;">
+              Recycling
+            </span>
+
+            <span style="background:#eef7ee;color:#2e7d32;padding:6px 10px;border-radius:20px;font-size:13px;">
+              Composting
+            </span>
+
+            <span style="background:#eef7ee;color:#2e7d32;padding:6px 10px;border-radius:20px;font-size:13px;">
+              Zero Waste
+            </span>
+
+          </div>
+
+        </div>
+
+      </aside>
+
+    </section>
+
+    <section id="posts">
+
+      <h2 style="margin-bottom:18px;">
+        Featured Articles
+      </h2>
+
+      <div class="grid">
+
+        <article class="card">
+
+          <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=80"
+          alt="Recycling">
+
+          <div class="pad">
+
+            <h3>Understanding Waste Segregation</h3>
+
+            <div class="meta">
+              Environmental Guide
+            </div>
+
+            <p class="excerpt">
+              Learn how separating biodegradable, recyclable,
+              and non-recyclable waste helps reduce landfill
+              pollution and protects the environment.
+            </p>
+
+            <a class="btn"
+            href="#"
+            style="margin-top:12px;display:inline-block;">
+              Read More
+            </a>
+
+          </div>
+
+        </article>
+
+         <article class="card">
+  <img
+    src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80"
+    alt="Waste Segregation"
+  />
+
+  <div class="pad">
+    <h3>Waste Segregation at Home</h3>
+
+    <div class="meta">July 20, 2026 • 5 min read</div>
+
+    <p class="excerpt">
+      Discover the importance of separating biodegradable,
+      recyclable, and residual waste to help reduce pollution
+      and improve recycling efficiency.
+    </p>
+
+    <a
+      class="btn"
+      href="#"
+      style="margin-top:12px; display:inline-block;"
+    >
+      Read More
+    </a>
+  </div>
+</article>
+
+<article class="card">
+  <img
+    src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=80"
+    alt="Recycling"
+  />
+
+  <div class="pad">
+    <h3>The Benefits of Recycling</h3>
+
+    <div class="meta">July 15, 2026 • 6 min read</div>
+
+    <p class="excerpt">
+      Recycling helps conserve natural resources, saves energy,
+      reduces greenhouse gas emissions, and keeps valuable
+      materials out of landfills.
+    </p>
+
+    <a
+      class="btn"
+      href="#"
+      style="margin-top:12px; display:inline-block;"
+    >
+      Read More
+    </a>
+  </div>
+</article>
+
+<article class="card">
+  <img
+    src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=1200&q=80"
+    alt="Community Cleanup"
+  />
+
+  <div class="pad">
+    <h3>Community Clean-Up Drives</h3>
+
+    <div class="meta">July 8, 2026 • 4 min read</div>
+
+    <p class="excerpt">
+      Community clean-up activities encourage teamwork,
+      reduce litter, and inspire people to take responsibility
+      for keeping their surroundings clean.
+    </p>
+
+    <a
+      class="btn"
+      href="#"
+      style="margin-top:12px; display:inline-block;"
+    >
+      Read More
+    </a>
+  </div>
+</article>
+
+<section class="newsletter" style="margin-top:40px;">
+
+    <div class="newsletter-inner">
+
+        <div class="newsletter-box">
+
+            <h2>Join Our Newsletter</h2>
+
+            <p class="meta">
+                Get the latest articles about Solid Waste Management,
+                recycling, and environmental conservation delivered
+                straight to your inbox.
+            </p>
+
+            <form class="newsletter-form">
+
+                <input
+                    type="email"
+                    placeholder="Enter your email address"
+                    required
+                >
+
+                <button class="btn" type="submit">
+                    Subscribe
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+      </div>
+    </footer>
+  </body>
+</html>
